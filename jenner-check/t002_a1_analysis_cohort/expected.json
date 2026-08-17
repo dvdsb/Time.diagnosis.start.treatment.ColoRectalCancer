@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T18:30:00Z",
+  "_captured_run_id": "r_6a3ed891f736418e881eeeaedd0f3c49",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Ea_scrcr (20 rows, 10 columns).",
+    "NOTE: Wrote FlowChart2 (19 rows, 9 columns).",
+    "NOTE: Wrote FlowFinal (12 rows",
+    "NOTE: PROC PRINT completed"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

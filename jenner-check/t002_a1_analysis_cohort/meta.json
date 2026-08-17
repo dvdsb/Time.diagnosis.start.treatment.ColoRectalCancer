@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_a1_analysis_set",
+  "source_file": "A1_analys_set_derivation.sas",
+  "source_blob_sha": "9945d7024819df0b998db377e4dd833a84d1df92",
+  "source_commit": "c755b145a2dc873cb105f6d73601014086a7acf7",
+  "notes": "Derives the study's analysis-set inclusion/exclusion funnel (I1/I2/E3/E4 flags via BY-group first.lopnr counter) exactly as in the source script; substituted a 20-row synthetic SCRCR-shaped registry extract for the restricted dat.Ea_scrcr_20210608 registry table (individual patient data is never public per the repo's README/ethics approval). Dropped the CHK-dependent multi-row-per-patient reconciliation block (rader/rdate sections) since that input table isn't derivable from public info; kept the core funnel and added a row-count PROC SQL summary to make the funnel's effect visible."
+}

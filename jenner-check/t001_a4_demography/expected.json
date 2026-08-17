@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T18:45:00Z",
+  "_captured_run_id": "r_e3da4f0d7adf4790be3f80c3a2ed516e",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote demo (68 rows, 10 columns).",
+    "NOTE: PROC PRINT completed: 68 observations printed, 10 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "The variable MISSING in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable MISSING in the DROP, KEEP, or RENAME list has never been referenced.",
+      "The variable MISSING in the DROP, KEEP, or RENAME list has never been referenced."
+    ]
+  }
+}

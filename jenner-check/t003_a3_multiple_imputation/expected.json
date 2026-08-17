@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-08-17T18:55:00Z",
+  "_captured_run_id": "r_f56feeb8abab4fb3a16869b9081699f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC MI completed.",
+    "NOTE: Wrote IMP (80 rows, 26 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

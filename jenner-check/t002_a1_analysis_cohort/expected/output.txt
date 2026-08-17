@@ -1,0 +1,26 @@
+          Analysis-set derivation funnel result (synthetic sample, adapted from A1_analys_set_derivation.sas)
+
+lopnr  lopnr_cnter  SET  diagdate_scrcr  year_
+    1            1    1      2009-03-01   2009
+    2            1    1      2010-05-10   2010
+    7            1    1      2015-06-06   2015
+   10            1    1      2010-04-04   2010
+   12            1    1      2012-06-06   2012
+   13            1    1      2013-03-03   2013
+   14            1    1      2014-10-10   2014
+   15            1    1      2015-01-01   2015
+   16            1    1      2016-05-05   2016
+   17            1    1      2009-07-07   2009
+   19            1    1      2011-04-04   2011
+   20            1    1      2012-08-08   2012
+
+                                   Row counts through the inclusion/exclusion funnel
+
+ord  step                  n
+---  -------------------  --
+  1  Ea_scrcr             20
+  2  FlowChart2 (I2=1)    19
+  3  FlowChart3 (I1=1)    16
+  4  FlowChart4 (E4=0)    15
+  5  FlowChart5 (E3=0)    12
+  6  FlowFinal (deduped)  12
