@@ -1,0 +1,50 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA X
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote X (16 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=X
+
+NOTE: Read 16 rows from X.
+NOTE: Wrote X (16 rows, 25 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA X
+
+
+NOTE: Read 16 rows from X.
+NOTE: Wrote X (16 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=X
+
+NOTE: Read 16 rows from X.
+NOTE: Wrote X (16 rows, 25 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA MP
+
+
+NOTE: Read 16 rows from X.
+NOTE: Wrote MP (16 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MI data=MP
+
+NOTE: Output dataset IMP created with 80 observations.
+NOTE: PROC MI completed.
+NOTE: PROC SORT data=IMP
+
+NOTE: Read 80 rows from IMP.
+NOTE: Wrote IMP (80 rows, 26 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=IMP
+
+NOTE: PROC PRINT completed: 20 observations printed, 7 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_a3_multiple_imputation",
+  "source_file": "A3_Create_Multiple_imputations.sas",
+  "source_blob_sha": "5a2f9dd1a1011c1971ac255cf6bb2f4e6396d013",
+  "source_commit": "c755b145a2dc873cb105f6d73601014086a7acf7",
+  "notes": "Runs the study's PROC MI FCS multiple-imputation model (same CLASS list, same per-variable discrim/reg method assignment) exactly as in the source script, against a 16-row synthetic cohort with the same variable names/coding as the script's own `keep MP` list. Individual patient data is never public per the repo's README/ethics approval, so no real registry data was used. NIMPUTE reduced from 50 to 5 for a fast sample run; everything else (seed, CLASS/FCS spec) is unchanged. Output confirms N Miss=0 for all imputed continuous variables across all 5 imputations."
+}

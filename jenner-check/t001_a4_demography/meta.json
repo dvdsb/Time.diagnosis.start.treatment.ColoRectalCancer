@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_a4_demography",
+  "source_file": "A4_demography.sas",
+  "source_blob_sha": "f2bc10d3ee2c6d7bffe46000334b4eafd11d8877",
+  "source_commit": "c755b145a2dc873cb105f6d73601014086a7acf7",
+  "notes": "Builds the study's demography/patient-characteristics summary table (PROC FORMAT + derived Group1/konvlap/CCI_cat/Year_dik/YLAP + PROC TRANSPOSE/FREQ/UNIVARIATE crosstab) exactly as in the source script, against a 21-row synthetic cohort shaped like the restricted ny.X210706 analysis dataset (individual patient data is never public per the repo's README/ethics approval). Two small, behavior-preserving substitutions were needed to work around engine bugs found while adapting this script (both reported upstream as regression tests, not mentioned in the owner-facing PR): (1) the original's 'set X; ...; set X; output;' double-SET Total-row trick was replaced with an equivalent single-SET explicit-retain form; (2) the original's 'id Group1' in three PROC TRANSPOSE steps (which SAS 9.4 docs specify should key columns off Group1's *formatted* value, e.g. '0-28 days') was replaced with a pre-computed put(Group1, timediksh.) character ID variable to get the same column names/semantics."
+}

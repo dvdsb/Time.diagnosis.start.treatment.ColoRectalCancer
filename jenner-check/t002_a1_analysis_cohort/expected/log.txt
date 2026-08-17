@@ -1,0 +1,95 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Ea_scrcr
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote Ea_scrcr (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Ea_scrcr2
+
+
+NOTE: Read 20 rows from Ea_scrcr.
+NOTE: Wrote Ea_scrcr2 (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Ea_scrcr2
+
+NOTE: Read 20 rows from Ea_scrcr2.
+NOTE: Wrote Ea_scrcr2 (20 rows, 10 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA Ea_scrcr3
+
+
+NOTE: Read 20 rows from Ea_scrcr2.
+NOTE: Wrote Ea_scrcr3 (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=Ea_scrcr3
+
+NOTE: Read 20 rows from .
+NOTE: Wrote  (20 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA FlowChart1
+
+
+NOTE: Read 20 rows from Ea_scrcr3.
+NOTE: Wrote FlowChart1 (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA FlowChart2
+
+
+NOTE: Read 20 rows from FlowChart1.
+NOTE: Wrote FlowChart2 (19 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA FlowChart3
+
+
+NOTE: Read 19 rows from FlowChart2.
+NOTE: Wrote FlowChart3 (16 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA FlowChart4
+
+
+NOTE: Read 16 rows from FlowChart3.
+NOTE: Wrote FlowChart4 (15 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA FlowChart5
+
+
+NOTE: Read 15 rows from FlowChart4.
+NOTE: Wrote FlowChart5 (12 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=FlowChart5
+
+NOTE: Read 12 rows from FlowChart5.
+NOTE: Wrote FlowChart5 (12 rows, 9 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA FlowFinal
+
+
+NOTE: Read 12 rows from FlowChart5.
+NOTE: Wrote FlowFinal (12 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=FlowFinal
+
+NOTE: PROC PRINT completed: 12 observations printed, 5 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

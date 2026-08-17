@@ -1,0 +1,72 @@
+                         Demography summary (synthetic sample, adapted from A4_demography.sas)
+
+    _NAME_                   _LABEL_          newcol  location        _0_28_days       _29_56_days         _57__days             Total  Missing   n
+A2_lapa     Laparoscopy               0                      1                    1(100%)                             1(50%)                  .   1
+A2_lapa     Laparoscopy               1                      1  1(100%)                                               1(50%)                  .   2
+BMI         BMI                       Median(Q1; Q3)         1  22(22;24)         28(28;29)         24(23;24)         24(22;28)               .   1
+BMI         BMI                       Min; max               1  22;24             28;29             23;24             22;29                   .   1
+CCI_cat                               0                      1  1(100%)                                               1(50%)                  .   4
+CCI_cat                               1                      1                    1(100%)                             1(50%)                  .   5
+CCI_weight  CCI (weighted)            Median(Q1; Q3)         1  0(0;0)            2(1;2)            1(1;1)            1(0;1)                  .   3
+CCI_weight  CCI (weighted)            Min; max               1  0;0               1;2               1;1               0;2                     .   3
+DispInkKE0  Disposable income         Median(Q1; Q3)         1  210000(195000;24  180000(175000;18  217500(215000;22  210000(185000;22        .   5
+DispInkKE0  Disposable income         Min; max               1  195000;245000     175000;185000     215000;220000     175000;245000           .   5
+YLAP                                  0                      1                    1(100%)                             1(50%)                  .   7
+YLAP                                  1                      1  1(100%)                                               1(50%)                  .   8
+Year_dik                              0                      1  1(100%)           1(100%)                             2(100%)                 .  10
+Ymethod                               2009 Lap               1  1(100%)                                               1(50%)                  .  12
+Ymethod                               2010 Open              1                    1(100%)                             1(50%)                  .  13
+asa_class   ASA class                 2                      1                    1(100%)                             1(50%)                  .  16
+asa_class   ASA class                 3                      1  1(100%)                                               1(50%)                  .  17
+bcntry      Birth country             1                      1  1(100%)           1(100%)                             2(100%)                 .  18
+cM          Clinical M                                       1  1(100%)           1(100%)                             2(100%)                 .  21
+cN          Clinical N                                       1  1(100%)                                               1(50%)                  .  22
+cN          Clinical N                                       1                    1(100%)                             1(50%)                  .  24
+cT          Clinical T                                       1  1(100%)           1(100%)                             2(100%)                 .  25
+diagage     Age at diagnosis          Median(Q1; Q3)         1  47(45;61)         53(51;55)         59(58;59)         55(47;59)               .   7
+diagage     Age at diagnosis          Min; max               1  45;61             51;55             58;59             45;61                   .   7
+konvlap                               0                      1                    1(100%)                             1(50%)                  .  27
+konvlap                               2                      1  1(100%)                                               1(50%)                  .  29
+lung        Lung metastasis           0                      1  1(100%)           1(100%)                             2(100%)                 .  30
+neoadj_ct   Neoadjuvant chemo         0                      1  1(100%)           1(100%)                             2(100%)                 .  32
+neoadj_rt   Neoadjuvant radiotherapy  0                      1  1(100%)           1(100%)                             2(100%)                 .  34
+pM          Pathological M                                   1  1(100%)                                               1(50%)                  .  36
+pM          Pathological M                                   1                    1(100%)                             1(50%)                  .  38
+pN          Pathological N                                   1  1(100%)           1(100%)                             2(100%)                 .  39
+pt_cat      pT category               2                      1  1(100%)                                               1(50%)                  .  41
+pt_cat      pT category               3                      1                    1(100%)                             1(50%)                  .  42
+sex         Sex                       1                      1  1(100%)                                               1(50%)                  .  44
+sex         Sex                       2                      1                    1(100%)                             1(50%)                  .  46
+uicc_final  UICC stage                2                      1  1(100%)                                               1(50%)                  .  47
+uicc_final  UICC stage                3                      1                    1(100%)                             1(50%)                  .  49
+utbildning  Education                 2                      1  1(100%)                                               1(50%)                  .  50
+utbildning  Education                 3                      1                    1(100%)                             1(50%)                  .  52
+A2_lapa     Laparoscopy               1                      2                                      1(100%)                                   .   3
+BMI         BMI                       Median(Q1; Q3)         2  23(22;25)         27(27;27)         24(23;25)         25(25;27)               .   2
+BMI         BMI                       Min; max               2  22;25             27;27             23;25             23;27                   .   2
+CCI_cat                               2                      2                                      1(100%)                                   .   6
+CCI_weight  CCI (weighted)            Min; max               2  0;0               2;3               1;2               0;3                     .   4
+CCI_weight  CCI (weighted)            Median(Q1; Q3)         2  0(0;0)            3(2;3)            2(1;2)            2(1;2)                  .   4
+DispInkKE0  Disposable income         Median(Q1; Q3)         2  222500(205000;24  162500(160000;16  240000(230000;25  205000(165000;23        .   6
+DispInkKE0  Disposable income         Min; max               2  205000;240000     160000;165000     230000;250000     160000;250000           .   6
+YLAP                                  1                      2                                      1(100%)                                   .   9
+Year_dik                              0                      2                                      1(100%)                                   .  11
+Ymethod                               2011 Lap               2                                      1(100%)                                   .  14
+asa_class   ASA class                 1                      2                                      1(100%)                                   .  15
+bcntry      Birth country             1                      2                                      1(100%)                                   .  19
+cM          Clinical M                                       2                                      1(100%)                                   .  20
+cN          Clinical N                                       2                                      1(100%)                                   .  23
+cT          Clinical T                                       2                                      1(100%)                                   .  26
+diagage     Age at diagnosis          Median(Q1; Q3)         2  63(62;63)         71(70;72)         67(66;68)         68(66;70)               .   8
+diagage     Age at diagnosis          Min; max               2  62;63             70;72             66;68             63;72                   .   8
+konvlap                               1                      2                                      1(100%)                                   .  28
+lung        Lung metastasis           0                      2                                      1(100%)                                   .  31
+neoadj_ct   Neoadjuvant chemo         1                      2                                      1(100%)                                   .  33
+neoadj_rt   Neoadjuvant radiotherapy  1                      2                                      1(100%)                                   .  35
+pM          Pathological M                                   2                                      1(100%)                                   .  37
+pN          Pathological N                                   2                                      1(100%)                                   .  40
+pt_cat      pT category               4                      2                                      1(100%)                                   .  43
+sex         Sex                       1                      2                                      1(100%)                                   .  45
+uicc_final  UICC stage                2                      2                                      1(100%)                                   .  48
+utbildning  Education                 2                      2                                      1(100%)                                   .  51
+
